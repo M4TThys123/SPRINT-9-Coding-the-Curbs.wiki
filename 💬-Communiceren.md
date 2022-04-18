@@ -1,1 +1,1 @@
-Ik luister aandachtig en denk mee met de opdrachtgever. Ik heb aantekeningen en aanpassing gemaakt van de feedback van de opdrachtgever: Iskandar Tange (debrief & mails); docenten: Joost (code hulp), Justus (Activity Diagram) & Charlie (visueel Design call);
+Als feedback van Justus kreeg ik dat ik verbaal erg stek ben, ik ben goed in het verwoorden van mijn eigen ideeën en ik kan mijzelf goed verwoorden. Ik krijg vaker feedback dat ik dit goed kan. Verder ben ik het hier mee eens, echter denk ik dat ik daar nog wel in kan verbeteren.
