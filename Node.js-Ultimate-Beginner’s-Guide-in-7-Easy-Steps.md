@@ -68,3 +68,6 @@ cd ..  = (map terug)
 *Recommended For Most User 16.16.2*
 
 *Latest Version 17.8.0*
+
+## Ontwikkeling in Frontend vakgebied
+Een grote ontwikkeling binnen het frontend vakgebied is de overgang van statische website, waarbij je alles zelf moet coderen en bedenken. Naar het renderen van dynamische websites, waarbij je data uit een API of een database haalt. Hierbij zit er nog een groot verschil tussen het client sider renderen & het server sider renderen van een pagina. Serverside renderen is de meeste toegankelijk, doordat de JavaScript op de server uit word gevoerd, daarom is de website ook te zien op browsers die JavaScript uit hebben staan.
