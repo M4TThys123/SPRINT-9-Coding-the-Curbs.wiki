@@ -38,7 +38,7 @@ app.get('/render', (req, res) => {
   })
 ```
 
-Tempte met API data
+Template met API data
 ```html
 <% smartzones.forEach(function(smartzone) { %>
 <section class="card">
